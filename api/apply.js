@@ -6,9 +6,9 @@
 //   MAIL_FROM       : 보내는 주소(Resend에서 인증한 도메인 주소, 예: 바카르 <apply@vacar.co.kr>)
 
 const FIELDS = [
-  ['name', '이름'], ['phone', '휴대폰 번호'], ['email', '이메일'], ['region', '지역'],
-  ['type', '등록 유형'], ['model', '모델·연식'], ['ops', '희망 운영 방식'], ['owner', '명의 유형'],
-  ['memo', '문의 사항'], ['marketing', '마케팅 수신 동의'], ['page', '신청 페이지'],
+  ['name', '이름'], ['phone', '휴대폰 번호'], ['email', '이메일'], ['region', '지역'], ['sigungu', '시·군·구'],
+  ['housing', '거주 형태'], ['type', '등록 유형'], ['model', '모델·연식'], ['ops', '희망 운영 방식'], ['owner', '명의 유형'],
+  ['calc', '계산기 결과'], ['memo', '문의 사항'], ['marketing', '마케팅 수신 동의'], ['page', '신청 페이지'],
 ];
 
 const esc = (v) => String(v ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -31,9 +31,10 @@ module.exports = async function handler(req, res) {
   const rows = FIELDS.map(([k, label]) => {
     let v = d[k];
     if (k === 'marketing') v = d[k] ? '동의' : '미동의';
-    return `<tr><th align="left" style="padding:6px 12px;background:#EEF1FA">${label}</th><td style="padding:6px 12px">${esc(v) || '-'}</td></tr>`;
+    return `<tr><th align="left" style="padding:6px 12px;background:#F5F5F7">${label}</th><td style="padding:6px 12px">${esc(v) || '-'}</td></tr>`;
   }).join('');
-  const html = `<h2 style="color:#00005F">[${product}] 호스트 사전등록 신청</h2><p>신청 시각: ${now} (KST)</p><table border="1" cellspacing="0" style="border-collapse:collapse;border-color:#D9DDEA">${rows}</table>`;
+  const kind = d.alert ? '지역 오픈 알림' : '사전등록';
+  const html = `<h2 style="color:#161718">[${product}] 호스트 ${kind} 신청</h2><p>신청 시각: ${now} (KST)</p><table border="1" cellspacing="0" style="border-collapse:collapse;border-color:#E6E7EB">${rows}</table>`;
 
   if (!process.env.RESEND_API_KEY || !process.env.MAIL_TO) {
     console.log('[apply] 메일 설정 없음 — 신청 내용:', JSON.stringify({ ...d, privacy: true }));
@@ -47,7 +48,7 @@ module.exports = async function handler(req, res) {
       from: process.env.MAIL_FROM || '바카르 사전등록 <onboarding@resend.dev>',
       to: process.env.MAIL_TO.split(',').map((s) => s.trim()),
       reply_to: d.email || undefined,
-      subject: `[${product} 사전등록] ${d.name} / ${d.region} / ${d.type}`,
+      subject: `[${product} ${kind}] ${d.name} / ${d.region}${d.sigungu ? ' ' + d.sigungu : ''} / ${d.type}`,
       html,
     }),
   });
