@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>승용차 호스트 모집 | 바카르</title>
+<meta name="description" content="경기·충남에서 내 승용차를 이웃에게 빌려주고 수익을 받으세요. 허가 기념 등록 대행비 무료, 등록일부터 3년간 호스트 수수료 0원(선착순 100대).">
+<meta property="og:title" content="승용차 호스트 모집 | 바카르">
+<meta property="og:description" content="세워 둔 내 차, 이웃에게 빌려주고 수익을. 3년간 호스트 수수료 0원.">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://s3-rms-production.s3.amazonaws.com/static/img/favicon/favicon-32x32.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --navy:#161718; --orange:#2774F6; --ink:#161718; --mid:#7C7F87;
+  --line:#E6E7EB; --sky:#F5F5F7; --paper:#FFF2E4;
+  --blue:#2774F6; --blue-deep:#1E5FD0; --pastel-sky:#E6F5FF; --pastel-blue:#EDF5FE; --peach:#FFF2E4; --white:#FFFFFF; --orange-soft:#FFF1EE;
+  --wrap:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--white);line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.num{font-variant-numeric:tabular-nums}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.top img{height:26px;width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:700;border-radius:10px;padding:14px 22px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:#E02A07}
+.btn-line{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-line:hover{background:var(--sky)}
+.btn-sm{padding:9px 16px;font-size:15px}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:0;bottom:0;width:46%;
+  background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.06) 46px 50px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding-top:72px;padding-bottom:72px;align-items:center}
+.badge{display:inline-block;font-size:14px;font-weight:600;color:#C9CCF2;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 12px;margin-bottom:22px}
+.hero h1{font-size:clamp(34px,5.2vw,56px);line-height:1.18;font-weight:800;letter-spacing:-.025em}
+.hero h1 .road{display:block;color:var(--orange)}
+.hero p.lead{margin-top:20px;font-size:18px;color:#D6D8F3;max-width:30em}
+.hero .ctas{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn-line:hover{background:rgba(255,255,255,.08)}
+.ledger{background:#fff;color:var(--ink);border-radius:16px;padding:22px 22px 14px;box-shadow:0 24px 48px rgba(0,0,40,.35)}
+.ledger h2{font-size:15px;font-weight:700;color:var(--mid);margin-bottom:8px}
+.ledger ol{list-style:none}
+.ledger li{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-top:1px dashed var(--line)}
+.ledger li:first-child{border-top:0}
+.ledger .who{font-size:15px}
+.ledger .who b{display:block;font-size:17px}
+.ledger .amt{font-size:28px;font-weight:800;color:var(--orange)}
+.ledger .amt small{font-size:14px;font-weight:600;color:var(--mid);margin-left:2px}
+.ledger .cap{font-size:13px;color:var(--mid);padding-top:8px;border-top:1px solid var(--line)}
+
+/* offer strip */
+.offer{border-bottom:1px solid var(--line)}
+.offer .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.offer div.item{padding:28px 24px;border-left:1px solid var(--line)}
+.offer div.item:first-child{border-left:0;padding-left:0}
+.offer strong{display:block;font-size:22px;font-weight:800;color:var(--navy)}
+.offer span{font-size:15px;color:var(--mid)}
+
+/* sections */
+section.block{padding:88px 0}
+section.block.alt{background:var(--sky)}
+.block h2{font-size:clamp(26px,3.4vw,36px);line-height:1.3;font-weight:800;letter-spacing:-.02em;color:var(--navy);max-width:22em}
+.block .intro{margin-top:14px;font-size:17px;color:var(--mid);max-width:38em}
+
+/* operation compare */
+.ops{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--navy);border-radius:14px;overflow:hidden}
+.ops > div{padding:30px 28px;background:#fff}
+.ops > div + div{border-left:2px solid var(--navy);background:var(--navy);color:#fff}
+.ops h3{font-size:21px;font-weight:800;margin-bottom:6px}
+.ops .sub{font-size:15px;color:var(--mid);margin-bottom:18px}
+.ops > div + div .sub{color:#C9CCF2}
+.ops ul{list-style:none}
+.ops li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;display:flex;justify-content:space-between;gap:12px}
+.ops > div + div li{border-top-color:rgba(255,255,255,.18)}
+.ops li em{font-style:normal;font-weight:700}
+.ops .tag{display:inline-block;margin-top:18px;font-size:14px;font-weight:700;background:var(--orange);color:#fff;border-radius:6px;padding:4px 10px}
+.note{margin-top:14px;font-size:14px;color:var(--mid)}
+
+/* revenue */
+.hosts{margin-top:40px;border-top:2px solid var(--navy)}
+.host{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line)}
+.host.head{padding:12px 4px;font-size:14px;color:var(--mid);font-weight:600}
+.host .name b{font-size:19px;font-weight:800;color:var(--navy)}
+.host .name span{display:block;font-size:14px;color:var(--mid)}
+.host .v{text-align:right;font-size:22px;font-weight:700}
+.host .v.main{font-size:30px;font-weight:800;color:var(--orange)}
+.host .v small{font-size:14px;color:var(--mid);font-weight:600;margin-left:2px}
+.host .v .mo{display:block;font-size:13px;color:var(--mid);font-weight:500}
+.host.head .v{font-size:14px;font-weight:600}
+.fine{margin-top:16px;font-size:13px;color:var(--mid);line-height:1.7}
+
+/* calculator */
+.calc{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.calc .inputs,.calc .out{background:#fff;border-radius:14px;padding:28px;border:1px solid var(--line)}
+.field{margin-bottom:26px}
+.field:last-child{margin-bottom:0}
+.field label{display:flex;justify-content:space-between;font-weight:700;margin-bottom:10px}
+.field label output{color:var(--orange);font-weight:800}
+.field .hint{font-size:13px;color:var(--mid);margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--orange);height:28px}
+.calc .out{background:var(--navy);color:#fff;border:0}
+.out dl{display:grid;gap:0}
+.out .row{padding:16px 0;border-top:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.out .row:first-child{border-top:0;padding-top:0}
+.out dt{font-size:15px;color:#C9CCF2}
+.out dd{font-size:26px;font-weight:800}
+.out .row.big dd{font-size:38px;color:#fff}
+.out .row.big dd span{color:var(--orange)}
+.out p{margin-top:16px;font-size:13px;color:#C9CCF2;line-height:1.7}
+
+/* insurance */
+.ins{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;background:#fff}
+.ins div{padding:24px 22px;border-left:1px solid var(--line)}
+.ins div:first-child{border-left:0}
+.ins b{display:block;font-size:20px;font-weight:800;color:var(--navy)}
+.ins span{font-size:14px;color:var(--mid)}
+
+/* steps */
+.steps{margin-top:40px;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative}
+.steps li{counter-increment:s;padding:0 12px 0 0;position:relative}
+.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#fff;border:2px solid var(--navy);color:var(--navy);font-weight:800;margin-bottom:14px;position:relative;z-index:1}
+.steps li.us::before{background:var(--orange);border-color:var(--orange);color:#fff}
+.steps::before{content:"";position:absolute;left:20px;right:40px;top:19px;border-top:2px dashed var(--navy);opacity:.35}
+.steps b{display:block;font-size:16px}
+.steps span{font-size:14px;color:var(--mid)}
+
+/* eligibility */
+.elig{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.elig div{border-top:3px solid var(--navy);padding-top:16px}
+.elig dt{font-size:14px;color:var(--mid)}
+.elig dd{font-size:19px;font-weight:800;color:var(--navy);margin-top:4px}
+.elig dd span{display:block;font-size:14px;font-weight:500;color:var(--mid)}
+
+/* perks */
+.perks{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.perks div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.perks b{display:block;font-size:19px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.perks p{font-size:15px;color:var(--mid)}
+
+/* faq */
+.faq{margin-top:32px;border-top:2px solid var(--navy)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 4px;font-size:17px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:10px;top:50%;width:10px;height:10px;border-right:2px solid var(--navy);border-bottom:2px solid var(--navy);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq .a{padding:0 4px 22px;color:var(--mid);font-size:16px;max-width:48em}
+
+/* form */
+.apply{background:var(--navy);color:#fff}
+.apply .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.apply h2{color:#fff}
+.apply .intro{color:#C9CCF2}
+.apply ul.benefit{list-style:none;margin-top:28px}
+.apply ul.benefit li{padding:12px 0;border-top:1px solid rgba(255,255,255,.18);font-size:16px;padding-left:28px;position:relative}
+.apply ul.benefit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:7px;border-left:2.5px solid var(--orange);border-bottom:2.5px solid var(--orange);transform:rotate(-45deg)}
+.apply .contact{margin-top:28px;font-size:15px;color:#C9CCF2}
+.apply .contact b{color:#fff}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:32px}
+.f{margin-bottom:18px}
+.f label,.f legend{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
+.f label i,.f legend i{color:var(--orange);font-style:normal}
+.f input[type=text],.f input[type=tel],.f input[type=email],.f select,.f textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(0,0,95,.12)}
+.f textarea{min-height:90px;resize:vertical}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+fieldset{border:0}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choices.three{grid-template-columns:repeat(3,1fr)}
+.choices label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:12px;font-weight:500;font-size:15px;cursor:pointer;margin:0}
+.choices input{accent-color:var(--navy);width:18px;height:18px}
+.choices label:has(input:checked){border-color:var(--navy);background:var(--sky);font-weight:700}
+.agree{font-size:14px;color:var(--mid);margin:6px 0 10px}
+.agree label{display:flex;gap:8px;align-items:flex-start;font-weight:500;cursor:pointer}
+.agree input{margin-top:4px;accent-color:var(--navy);width:16px;height:16px;flex:none}
+.agree details{margin:4px 0 10px 24px;font-size:13px}
+.agree summary{cursor:pointer;text-decoration:underline}
+form .btn{width:100%;margin-top:8px;font-size:17px;padding:16px}
+.msg{margin-top:12px;font-size:15px;font-weight:600}
+.msg.err{color:#C41E00}
+.thanks{display:none;text-align:center;padding:20px 0}
+.thanks b{display:block;font-size:22px;color:var(--navy);margin-bottom:8px}
+.cond{display:none}
+.cond.open{display:block}
+
+footer{background:#0A0A3C;color:#9EA2C9;font-size:14px;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#fff}
+footer p{line-height:1.8}
+
+.sticky-cta{display:none}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:48px}
+  .hero::after{width:70%}
+  .offer .wrap{grid-template-columns:1fr}
+  .offer div.item{border-left:0;border-top:1px solid var(--line);padding:18px 0}
+  .offer div.item:first-child{border-top:0}
+  .ops{grid-template-columns:1fr}
+  .ops > div + div{border-left:0;border-top:2px solid var(--navy)}
+  .host{grid-template-columns:1fr 1fr;gap:10px 12px}
+  .host .name{grid-column:1/-1}
+  .host .v{text-align:left}
+  .host.head{display:none}
+  .host .v::before{content:attr(data-label);display:block;font-size:13px;color:var(--mid);font-weight:500}
+  .calc,.perks,.apply .wrap{grid-template-columns:1fr}
+  .ins{grid-template-columns:1fr 1fr}
+  .ins div:nth-child(3){border-left:0}
+  .ins div:nth-child(n+3){border-top:1px solid var(--line)}
+  .steps{grid-template-columns:1fr;gap:18px}
+  .steps::before{left:19px;right:auto;top:20px;bottom:20px;border-top:0;border-left:2px dashed var(--navy)}
+  .steps li{display:grid;grid-template-columns:40px 1fr;column-gap:14px;padding:0}
+  .steps li::before{margin:0;grid-row:span 2}
+  .elig{grid-template-columns:1fr 1fr}
+  section.block{padding:64px 0}
+  .sticky-cta{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);z-index:9}
+  .sticky-cta .btn{width:100%}
+  body{padding-bottom:76px}
+}
+@media (max-width:520px){
+  .grid2,.choices.three{grid-template-columns:1fr}
+  form{padding:22px}
+  .ledger .amt{font-size:24px}
+}
+
+/* 앱 파스텔 톤 (vacar.co.kr 앱 홈 카드 색상 기준) */
+.btn-primary{background:var(--blue)}
+.btn-primary:hover{background:var(--blue-deep)}
+:focus-visible{outline-color:var(--blue)}
+.hero{background:var(--peach);color:var(--ink)}
+.hero::after{display:none}
+.badge{color:#8A5A2B;border-color:#F3D9BC;background:#FFF8F0}
+.hero h1{color:var(--ink)}
+.hero h1 .road{color:var(--ink)}
+.hero p.lead{color:#5E5A55}
+.hero .btn-line{background:#fff;color:var(--ink);border-color:#fff}
+.hero .btn-line:hover{background:#FFF8F0}
+.ledger{box-shadow:none;border:0;border-radius:20px}
+.ledger .amt,.host .v.main{color:var(--blue)}
+.offer strong{color:var(--ink)}
+.block h2{color:var(--ink)}
+.ops{border:0;gap:12px;overflow:visible}
+.ops > div{background:var(--sky);border-radius:20px}
+.ops > div + div{border-left:0;background:var(--pastel-sky);color:var(--ink)}
+.ops > div + div .sub{color:var(--mid)}
+.ops > div + div li{border-top-color:#C9E4FD}
+.ops .tag{background:#fff;color:var(--blue);border:1px solid #C9E4FD}
+.hosts,.faq{border-top:1px solid var(--ink)}
+.host .name b{color:var(--ink)}
+.field label output{color:var(--blue)}
+input[type=range]{accent-color:var(--blue)}
+.calc .inputs{border:0;background:var(--sky);border-radius:20px}
+.calc .out{background:var(--pastel-blue);color:var(--ink);border:0;border-radius:20px}
+.out .row{border-top-color:#C9E4FD}
+.out dt,.out p{color:var(--mid)}
+.out .row.big dd{color:var(--ink)}
+.out .row.big dd span{color:var(--blue)}
+section.block.alt .calc .inputs,section.block.alt .perks div,section.block.alt .ins{background:#fff}
+.ins{border:0;border-radius:20px;background:var(--sky)}
+.ins b,.elig dd,.perks b{color:var(--ink)}
+.steps li::before{border:1.5px solid #C9E4FD;color:var(--blue);background:#fff}
+.steps li.us::before{background:var(--blue);border-color:var(--blue);color:#fff}
+.steps::before{border-top-color:#C9E4FD;opacity:1}
+.elig div{border-top:2px solid var(--ink)}
+.perks div{border:0;border-radius:20px}
+.faq summary::after{border-color:var(--mid)}
+.apply{background:var(--peach);color:var(--ink)}
+.apply h2{color:var(--ink)}
+.apply .intro,.apply .contact{color:#5E5A55}
+.apply .contact b{color:var(--ink)}
+.apply ul.benefit li{border-top-color:#F3D9BC}
+.apply ul.benefit li::before{border-color:var(--blue)}
+form{border:0;border-radius:20px}
+.f label i,.f legend i{color:#F94239}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(39,116,246,.15)}
+.choices input,.agree input{accent-color:var(--blue)}
+.choices label:has(input:checked){border-color:var(--blue);background:var(--pastel-blue)}
+.thanks b{color:var(--ink)}
+footer{background:#F5F5F7;color:var(--mid);border-top:1px solid var(--line)}
+footer b{color:var(--ink)}
+@media (max-width:760px){.ops > div + div{border-top:0}}
+
+/* ===== 승용차 페이지 전용 ===== */
+.promo{background:#fff;border-radius:20px;padding:26px 26px 18px}
+.promo-tag{display:inline-block;font-size:13px;font-weight:700;color:var(--blue);background:var(--pastel-blue);border-radius:999px;padding:4px 12px}
+.promo h2{font-size:20px;font-weight:800;margin:14px 0 6px;color:var(--ink)}
+.promo dl div{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-top:1px dashed var(--line)}
+.promo dl div:first-child{border-top:0}
+.promo dt{font-size:16px;font-weight:600}
+.promo dd{font-size:15px;color:var(--mid)}
+.promo dd s{margin-right:6px}
+.promo dd b{font-size:26px;font-weight:800;color:var(--blue)}
+.promo .cap{font-size:13px;color:var(--mid);padding-top:8px;border-top:1px solid var(--line)}
+.persona{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.persona div{background:var(--sky);border-radius:20px;padding:26px}
+.persona b{display:block;font-size:19px;font-weight:800;margin-bottom:8px}
+.persona p{font-size:15px;color:var(--mid)}
+.age{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.age div{background:#fff;border-radius:16px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:2px}
+.age b{font-size:17px}
+.age span{grid-column:1;font-size:13px;color:var(--mid)}
+.age em{grid-row:1/3;grid-column:2;font-style:normal;font-weight:800;color:var(--blue);font-size:17px}
+/* 진단 계산기 */
+.diag{margin-top:36px;background:var(--sky);border-radius:24px;padding:32px;max-width:760px}
+.diag-head{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.bar{flex:1;height:8px;border-radius:99px;background:#fff;overflow:hidden}
+.bar span{display:block;height:100%;width:14%;background:var(--blue);border-radius:99px;transition:width .25s}
+.step-no{font-size:14px;color:var(--mid);font-weight:700;min-width:44px;text-align:right}
+.q h3{font-size:22px;font-weight:800;margin-bottom:6px}
+.qhint{font-size:15px;color:var(--mid);margin-bottom:18px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.pick{font:inherit;text-align:left;background:#fff;border:2px solid #fff;border-radius:16px;padding:20px;cursor:pointer;min-height:110px}
+.pick b{display:block;font-size:17px;margin-bottom:6px}
+.pick span{font-size:14px;color:var(--mid)}
+.pick:hover,.pick.on{border-color:var(--blue)}
+.pick.on{background:var(--pastel-blue)}
+.money{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:6px 18px;max-width:360px;border:1.5px solid var(--line)}
+.money:focus-within{border-color:var(--blue)}
+.money input{flex:1;border:0;font:inherit;font-size:26px;font-weight:800;padding:8px 0;width:100%;background:transparent;color:var(--ink);text-align:right}
+.money input:focus{outline:none}
+.money span{font-size:17px;font-weight:700;color:var(--mid)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button,.seg button{font:inherit;font-size:15px;font-weight:600;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--ink)}
+.chips.big button{padding:12px 20px;font-size:16px}
+.chips button.on,.seg button.on{border-color:var(--blue);background:var(--pastel-blue);color:var(--blue)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.judge{margin-top:12px;font-size:15px;font-weight:700;color:var(--blue)}
+.ym{display:flex;gap:10px;max-width:360px}
+.ym select{flex:1;font:inherit;font-size:17px;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.check{display:flex;gap:8px;align-items:center;margin-top:14px;font-size:15px;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--blue)}
+.verdict{margin-top:16px;border-radius:14px;padding:16px 18px;font-size:15px;background:#fff}
+.verdict b{display:block;font-size:17px;margin-bottom:4px}
+.verdict.ok b{color:#1B7F4B}
+.verdict.soon b{color:#B86E00}
+.verdict.no b{color:#D93A30}
+.verdict .btn{margin-top:12px;padding:10px 16px;font-size:15px}
+.slider{display:flex;align-items:center;gap:16px;background:#fff;border-radius:14px;padding:14px 18px;max-width:480px}
+.slider input{flex:1;accent-color:var(--blue);height:28px}
+.slider output{font-size:22px;font-weight:800;color:var(--blue);min-width:56px;text-align:right}
+.slider.inres{max-width:none;margin:18px 0 6px}
+.slider.inres label{font-size:14px;color:var(--mid);font-weight:600;white-space:nowrap}
+.diag-nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px}
+.diag-nav .btn{min-width:120px}
+.result{text-align:left}
+.r-lead,.r-sub{font-size:18px;font-weight:700}
+.r-total{font-size:clamp(40px,7vw,56px);font-weight:800;color:var(--blue);line-height:1.15;font-variant-numeric:tabular-nums}
+.result details{background:#fff;border-radius:14px;margin-top:10px}
+.result summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 18px;font-weight:700}
+.result summary::-webkit-details-marker{display:none}
+.result summary b{font-size:19px;font-variant-numeric:tabular-nums}
+.rows{padding:0 18px 12px}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.rows dt{color:var(--mid)}
+.rows dd{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows .sum dt{color:var(--ink);font-weight:700}
+.warn{margin-top:14px;font-size:14px;font-weight:600;color:#B86E00;background:#FFF6E5;border-radius:12px;padding:12px 14px}
+.result .fine{margin-top:12px}
+.r-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.region-note{font-size:14px;background:var(--pastel-blue);color:var(--ink);border-radius:10px;padding:10px 12px;margin:-6px 0 16px}
+.thanks span{display:block}
+.sticky-cta{gap:8px}
+@media (max-width:900px){
+  .persona,.age,.cards3{grid-template-columns:1fr}
+  .ins.tax4{grid-template-columns:1fr 1fr}
+  .diag{padding:22px}
+  .sticky-cta{display:flex}
+  .sticky-cta .btn{flex:1}
+}
+
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/" aria-label="바카르 호스트센터"><img src="https://s3-rms-production.s3.amazonaws.com/static/img/common/logo_wide.webp" alt="VACAR"></a>
+    <a class="btn btn-primary btn-sm" href="#apply">사전등록 신청</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge">국토교통부 규제특례 · 경기·충남 이웃 간 승용차 공유</span>
+      <h1>세워 둔 내 차,<span class="road">이웃에게 빌려주세요</span></h1>
+      <p class="lead">출퇴근 말고는 주차장에 서 있는 차, 쓰지 않는 날에만 이웃에게 빌려주세요. 등록은 바카르가 대행하고, 허가 기념으로 3년간 호스트 수수료를 받지 않습니다.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#apply">사전등록 신청하기</a>
+        <a class="btn btn-line" href="#calc">내 수익과 혜택 계산하기</a>
+      </div>
+    </div>
+    <aside class="promo" aria-labelledby="promo-title">
+      <p class="promo-tag">승용차 공유 허가 기념 · 선착순 100대</p>
+      <h2 id="promo-title">등록하면 이렇게 드려요</h2>
+      <dl>
+        <div><dt>등록 대행비</dt><dd><s>100만 원</s> <b>0원</b></dd></div>
+        <div><dt>호스트 수수료</dt><dd><s>20%</s> <b>3년간 0%</b></dd></div>
+      </dl>
+      <p class="cap">호스트 수수료 면제는 등록일부터 3년입니다.</p>
+    </aside>
+  </div>
+</section>
+
+<div class="offer">
+  <div class="wrap">
+    <div class="item"><strong>경기·충남</strong><span>충남에서는 바카르만 승용차 공유가 가능합니다</span></div>
+    <div class="item"><strong>기본 서류만 주세요</strong><span>대여사업 등록부터 번호판까지 바카르가 대행</span></div>
+    <div class="item"><strong>DB손해보험 영업용</strong><span>이용자는 따로 보험에 가입하지 않습니다</span></div>
+  </div>
+</div>
+
+<section class="block" id="for">
+  <div class="wrap">
+    <h2>이런 분께 잘 맞습니다</h2>
+    <div class="persona">
+      <div><b>주말에만 차를 쓰는 분</b><p>평일 내내 아파트 주차장에 서 있는 차로 이웃에게 빌려주고 매달 수익을 받으세요.</p></div>
+      <div><b>새 차를 살 계획인 분</b><p>사업자로 사면 부가세를 돌려받고 개별소비세가 면제되며, 취득세도 줄어듭니다.</p></div>
+      <div><b>유지비가 부담인 분</b><p>자동차세가 크게 줄고, 보험료·수리비·감가상각을 사업 경비로 처리할 수 있습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="tax">
+  <div class="wrap">
+    <h2>대여 수익에 세금 혜택까지 더해집니다</h2>
+    <p class="intro">자동차대여사업자(영업용)로 등록하면 받는 혜택입니다. 새 차는 대여사업 등록 승인 후에 출고받아야 혜택을 받을 수 있습니다.</p>
+    <div class="ins tax4">
+      <div><b>부가세 10% 환급</b><span>사업자로 세금계산서를 받아 구매한 경우</span></div>
+      <div><b>개별소비세 면제</b><span>새 승용차를 영업용으로 등록할 때</span></div>
+      <div><b>취득세 7% → 4%</b><span>영업용 취득세율 적용</span></div>
+      <div><b>자동차세 약 80~90%↓</b><span>영업용 세율 적용, 매년</span></div>
+    </div>
+    <p class="note">부가세 환급은 2년 이상 사업을 유지하는 조건이며, 중도에 폐업하면 일부를 돌려내야 합니다. 정확한 금액은 차량과 상황에 따라 다르니 상담 시 안내해 드립니다.</p>
+  </div>
+</section>
+
+<section class="block" id="calc">
+  <div class="wrap">
+    <h2>내 차로 얼마나 벌고 아낄 수 있을까요?</h2>
+    <p class="intro">질문 7개에 답하면 첫해 예상 금액을 계산해 드립니다. 1분이면 끝나요.</p>
+    <div class="diag" id="diag">
+      <div class="diag-head">
+        <div class="bar"><span id="bar"></span></div>
+        <p class="step-no" id="stepNo">1 / 7</p>
+      </div>
+
+      <div class="q" data-step="1">
+        <h3>어떤 차로 등록할까요?</h3>
+        <div class="cards3">
+          <button type="button" class="pick" data-type="own"><b>가지고 있는 차</b><span>자동차세가 매년 크게 줄어요</span></button>
+          <button type="button" class="pick" data-type="new"><b>새 차를 사서</b><span>부가세 환급·개별소비세 면제</span></button>
+          <button type="button" class="pick" data-type="used"><b>중고차를 사서</b><span>구매가의 약 10%를 돌려받아요</span></button>
+        </div>
+      </div>
+
+      <div class="q" data-step="2" hidden>
+        <h3 id="q2t">차량 가격을 알려주세요</h3>
+        <p class="qhint" id="q2h"></p>
+        <label class="money"><input id="price" type="text" inputmode="numeric" value="4,000" aria-label="차량 가격(만 원)"><span>만 원</span></label>
+        <div class="chips" data-for="price"><button type="button" data-v="2000">2,000만</button><button type="button" data-v="3000">3,000만</button><button type="button" data-v="4000">4,000만</button><button type="button" data-v="6000">6,000만</button></div>
+      </div>
+
+      <div class="q" data-step="3" hidden>
+        <h3>어떤 차인가요?</h3>
+        <p class="qhint">연료와 배기량으로 차급을 판단합니다.</p>
+        <div class="seg" id="fuel">
+          <button type="button" data-v="ice" class="on">가솔린·디젤·LPG</button>
+          <button type="button" data-v="hev">하이브리드</button>
+          <button type="button" data-v="ev">전기차</button>
+        </div>
+        <label class="money" id="ccWrap"><input id="cc" type="text" inputmode="numeric" value="1,999" aria-label="배기량(cc)"><span>cc</span></label>
+        <p class="judge" id="classOut"></p>
+      </div>
+
+      <div class="q" data-step="4" hidden>
+        <h3>최초등록일은 언제인가요?</h3>
+        <p class="qhint">자동차등록증의 '최초등록일'을 확인해 주세요.</p>
+        <div class="ym">
+          <select id="regY" aria-label="최초등록 연도"></select>
+          <select id="regM" aria-label="최초등록 월"></select>
+        </div>
+        <label class="check"><input type="checkbox" id="km" checked> 주행거리가 7만 km 미만이에요</label>
+        <div class="verdict" id="verdict"></div>
+      </div>
+
+      <div class="q" data-step="5" hidden>
+        <h3>연 소득은 어느 정도인가요?</h3>
+        <p class="qhint">세금 혜택을 계산하는 데만 씁니다. 대략 고르셔도 됩니다.</p>
+        <div class="chips big" data-for="income"><button type="button" data-v="3000">3,000만</button><button type="button" data-v="5000" class="on">5,000만</button><button type="button" data-v="8000">8,000만</button><button type="button" data-v="12000">1억 2,000만</button><button type="button" data-v="20000">2억 이상</button></div>
+      </div>
+
+      <div class="q" data-step="6" hidden>
+        <h3>1년 차량 유지비는 얼마쯤 드나요?</h3>
+        <p class="qhint">보험료·수리비·소모품·주유비 등. 차급 평균으로 채워 두었습니다.</p>
+        <label class="money"><input id="upkeep" type="text" inputmode="numeric" value="400" aria-label="연간 유지비(만 원)"><span>만 원</span></label>
+      </div>
+
+      <div class="q" data-step="7" hidden>
+        <h3>한 달에 며칠 빌려줄 수 있나요?</h3>
+        <p class="qhint">마지막 질문이에요! 쓰지 않는 날만 빌려주면 됩니다.</p>
+        <div class="slider"><input id="days" type="range" min="1" max="25" value="10" aria-label="월 공유일수"><output id="daysOut" for="days">10일</output></div>
+      </div>
+
+      <div class="result" id="result" hidden>
+        <p class="r-lead">첫해에 약</p>
+        <p class="r-total"><span id="rTotal">0</span>만 원</p>
+        <p class="r-sub">을 벌고 아낄 수 있어요</p>
+        <div class="slider inres"><label for="days2">한 달 공유일수</label><input id="days2" type="range" min="1" max="25" value="10"><output id="days2Out" for="days2">10일</output></div>
+        <details open><summary><span>대여 수익</span><b><span id="rRent">0</span>만 원</b></summary>
+          <dl class="rows"><div><dt>월 예상 대여 매출</dt><dd id="rMonth">-</dd></div><div><dt>연 예상 대여 매출</dt><dd id="rYear">-</dd></div><div><dt>늘어나는 소득세</dt><dd id="rTaxUp">-</dd></div><div class="sum"><dt>세후 대여 수익</dt><dd id="rAfter">-</dd></div></dl></details>
+        <details><summary><span>줄어드는 세금 (매년)</span><b><span id="rSave">0</span>만 원</b></summary>
+          <dl class="rows"><div><dt>자동차세</dt><dd id="rCarTax">-</dd></div><div><dt>소득세 (유지비·감가상각 경비 처리)</dt><dd id="rIncTax">-</dd></div></dl></details>
+        <details id="buyBox"><summary><span>구매 혜택 (한 번)</span><b><span id="rBuy">0</span>만 원</b></summary>
+          <dl class="rows"><div><dt>부가세 환급</dt><dd id="rVat">-</dd></div><div id="rowExcise"><dt>개별소비세 면제</dt><dd id="rExcise">-</dd></div><div><dt>취득세 감면</dt><dd id="rAcq">-</dd></div></dl></details>
+        <p class="warn" id="warnBuy">새 차·중고차는 반드시 대여사업 등록 승인 후에 출고(구매)해야 혜택을 받을 수 있습니다.</p>
+        <p class="fine">대여 매출은 차량가 × 0.16% × 연식 계수 × 공유일수로 계산한 추정치이며, 바카르 수수료를 빼기 전 금액입니다(허가 기념 3년간 호스트 수수료 0원). 소득세는 2026년 종합소득세율(지방소득세 포함)로 단순 계산했고, 감가상각은 차량가를 4년으로 나눴습니다. 실제 금액은 차량·지역·운영 방식·세무 처리에 따라 달라지며, 세금은 세무사와 확인해 주세요.</p>
+        <div class="r-cta"><a class="btn btn-primary" href="#apply">이 조건으로 사전등록하기</a><button type="button" class="btn btn-line" id="restart">처음부터 다시</button></div>
+      </div>
+
+      <div class="diag-nav" id="nav">
+        <button type="button" class="btn btn-line" id="prev">이전</button>
+        <button type="button" class="btn btn-primary" id="next">다음</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="insurance">
+  <div class="wrap">
+    <h2>이웃 간 공유 전용 영업용 보험으로 운영합니다</h2>
+    <p class="intro">바카르 승용차는 DB손해보험 영업용 보험에 가입합니다. 이용자는 따로 보험에 가입하지 않고, 보험료는 대여료에 포함되어 있습니다.</p>
+    <div class="ins">
+      <div><b>대인 무한</b><span>대인배상 1인당 무한</span></div>
+      <div><b>대물 최대 10억</b><span>가입 조건에 따라 다름</span></div>
+      <div><b>만 26세 이상</b><span>누구나 운전 가능</span></div>
+      <div><b>긴급출동</b><span>연 6회 포함</span></div>
+    </div>
+    <p class="note">보험료는 차종과 연식에 따라 다르며, 상담 시 견적을 안내해 드립니다. 보험 가입은 바카르 제휴 대리점(SIMG)을 통해 진행합니다.</p>
+  </div>
+</section>
+
+<section class="block" id="steps">
+  <div class="wrap">
+    <h2>복잡한 등록은 바카르가 대신합니다</h2>
+    <p class="intro">기본 서류만 주시면 자동차대여사업 등록부터 운영 개시 신고까지 바카르가 대행합니다. 대행비 100만 원은 선착순 100대까지 무료입니다. 보통 3~4주가 걸립니다.</p>
+    <ol class="steps">
+      <li><b>사전등록 신청</b><span>1분이면 끝나요</span></li>
+      <li><b>매니저 상담</b><span>등록 조건·혜택 안내</span></li>
+      <li><b>기본 서류 전달</b><span>등록증·신분증 등</span></li>
+      <li class="us"><b>등록 대행</b><span>대여사업·사업자 등록</span></li>
+      <li class="us"><b>보험·번호판</b><span>영업용 보험, 번호판 교체</span></li>
+      <li><b>운영 시작</b><span>예약 오픈</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block alt" id="eligibility">
+  <div class="wrap">
+    <h2>이런 분, 이런 차를 등록할 수 있습니다</h2>
+    <dl class="elig">
+      <div><dt>지역</dt><dd>경기·충남<span>주민등록 주소 기준</span></dd></div>
+      <div><dt>거주</dt><dd>주차장 있는 공동주택<span>아파트·오피스텔·연립·다세대·도시형생활주택·다가구</span></dd></div>
+      <div><dt>명의</dt><dd>개인 단독 명의<span>1명당 최대 2대 · 개인사업자 등록</span></dd></div>
+      <div><dt>주행거리</dt><dd>7만 km 미만<span>모든 차종 공통</span></dd></div>
+    </dl>
+    <div class="age">
+      <div><b>일반 승용차</b><span>2,000cc 이하</span><em>출고 5년 이내</em></div>
+      <div><b>대형 승용차</b><span>2,000cc 초과</span><em>출고 8년 이내</em></div>
+      <div><b>전기차</b><span>배기량 무관</span><em>출고 5년 이내</em></div>
+    </div>
+    <p class="note">등록할 수 없는 경우: 단독주택·기숙사·지식산업센터 거주, 11인승 이상 승합차, 화물차(포터·봉고·스타리아 밴 등), 장기렌트·리스·법인·공동명의 차량.</p>
+    <div class="perks">
+      <div><b>세무 대행 제휴</b><p>제휴사 주환세무회계가 부가세·종합소득세 신고와 장부 작성을 도와드립니다.</p></div>
+      <div><b>호스트 추천 보상 50만 원</b><p>소개해 주신 분이 호스트 등록을 마치면 추천해 주신 호스트님께 50만 원을 드립니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>영업용으로 등록하면 제가 차를 못 쓰나요?</summary><div class="a">아닙니다. 평소처럼 쓰시면 됩니다. 쓰실 날은 예약 불가일로 막아 두시면, 비어 있는 날에만 예약이 들어옵니다.</div></details>
+      <details><summary>등록비나 월회비가 있나요?</summary><div class="a">등록비와 월회비는 없습니다. 허가 기념으로 등록일부터 3년간 호스트 수수료(20%)를 받지 않고, 등록 대행비 100만 원도 선착순 100대까지 무료입니다. 카드 등 결제 수수료는 정산 시 별도로 차감됩니다.</div></details>
+      <details><summary>누가 제 차를 빌려가나요?</summary><div class="a">만 26세 이상으로 면허 확인을 마친 바카르 회원입니다. 규제특례 조건에 따라 호스트님 공동주택 반경 6km 이내 또는 같은 시·군·구에 사는 이웃이 이용합니다.</div></details>
+      <details><summary>사고가 나거나 차가 더러워지면 어떻게 하나요?</summary><div class="a">사고는 DB손해보험 영업용 보험으로 처리합니다. 대여 전후 사진을 기준으로 확인하고, 바카르 이용 규정에 따라 이용자에게 청소비·수리비와 패널티를 청구합니다.</div></details>
+      <details><summary>자동차대여사업 등록이 어렵지 않나요?</summary><div class="a">기본 서류만 주시면 바카르가 관할 시청 등록, 사업자 등록, 번호판 교체, 운영 개시 신고까지 대행합니다. 보통 3~4주가 걸립니다.</div></details>
+      <details><summary>보험료는 얼마인가요?</summary><div class="a">DB손해보험 영업용 보험이며, 차종과 연식에 따라 다릅니다. 상담 시 견적을 안내해 드리고, 보험료는 사업 경비로 처리할 수 있습니다.</div></details>
+      <details><summary>정산은 언제 받나요?</summary><div class="a">매월 1일부터 말일까지 반납이 끝난 예약을 모아 다음 달 10일에 정산해 드립니다.</div></details>
+      <details><summary>차를 사기 전인데 신청할 수 있나요?</summary><div class="a">가능합니다. 부가세 환급·개별소비세 면제 같은 구매 혜택은 대여사업 등록 승인 후에 출고(구매)해야 받을 수 있으니, 차를 사기 전에 먼저 상담받으세요.</div></details>
+      <details><summary>경기·충남이 아니면 등록할 수 없나요?</summary><div class="a">지금은 경기·충남만 등록할 수 있습니다. 다른 지역은 허가 지역이 늘어나는 대로 알려드리니, 아래 신청서로 '지역 오픈 알림'을 남겨 주세요.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="block apply" id="apply">
+  <div class="wrap">
+    <div>
+      <h2>사전등록 신청</h2>
+      <p class="intro">신청해 주시면 담당 매니저가 연락드립니다. 상담은 무료이고, 등록 여부는 상담 후에 정하시면 됩니다.</p>
+      <ul class="benefit">
+        <li>등록 대행비 100만 원 무료 (선착순 100대)</li>
+        <li>등록일부터 3년간 호스트 수수료 0원</li>
+        <li>DB손해보험 영업용 보험 안내</li>
+        <li>등록 의무 없는 무료 상담</li>
+      </ul>
+      <p class="contact">전화 상담 <b>02-785-9994</b> (평일 오전 9시~오후 6시)<br>카카오톡 채널 <b>'바카르'</b></p>
+    </div>
+    <form id="applyForm" novalidate>
+      <div class="grid2">
+        <div class="f"><label for="name">이름 <i>*</i></label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="f"><label for="phone">휴대폰 번호 <i>*</i></label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" required></div>
+      </div>
+      <div class="grid2">
+        <div class="f"><label for="region">지역 <i>*</i></label>
+          <select id="region" name="region" required>
+            <option value="">선택해 주세요</option>
+            <option>경기</option><option>충남</option>
+            <optgroup label="오픈 알림 신청">
+            <option>서울</option><option>인천</option><option>강원</option><option>충북</option><option>대전</option><option>세종</option><option>경북</option><option>경남</option><option>대구</option><option>울산</option><option>부산</option><option>전북</option><option>전남</option><option>광주</option><option>제주</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="f"><label for="sigungu">시·군·구</label><input id="sigungu" name="sigungu" type="text" placeholder="예: 고양시 덕양구"></div>
+      </div>
+      <p class="region-note" id="regionNote" hidden>아직 등록 지역이 아니에요. 신청하시면 <b>지역 오픈 알림</b>으로 접수되고, 허가 지역이 늘어나면 가장 먼저 연락드립니다.</p>
+      <div class="f"><label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="email"></div>
+      <fieldset class="f">
+        <legend>거주 형태</legend>
+        <div class="choices three">
+          <label><input type="radio" name="housing" value="아파트"> 아파트</label>
+          <label><input type="radio" name="housing" value="오피스텔"> 오피스텔</label>
+          <label><input type="radio" name="housing" value="연립·다세대·기타"> 연립·다세대 등</label>
+        </div>
+      </fieldset>
+      <fieldset class="f">
+        <legend>등록 유형 <i>*</i></legend>
+        <div class="choices three">
+          <label><input type="radio" name="type" value="보유 차량 등록" required> 가지고 있는 차</label>
+          <label><input type="radio" name="type" value="신차 구매 후 등록"> 새 차를 사서</label>
+          <label><input type="radio" name="type" value="중고차 구매 후 등록"> 중고차를 사서</label>
+        </div>
+      </fieldset>
+      <div class="f"><label for="model">차종·연식</label><input id="model" name="model" type="text" placeholder="예: 그랜저 2023년식 / 구매 예정 모델"></div>
+      <div class="f"><label for="memo">문의 사항</label><textarea id="memo" name="memo"></textarea></div>
+      <div class="agree">
+        <label><input type="checkbox" name="privacy" required> [필수] 개인정보 수집·이용에 동의합니다.</label>
+        <details><summary>내용 보기</summary>수집 항목: 이름, 휴대폰 번호, 이메일, 지역, 거주 형태, 차량 정보, 문의 내용 / 목적: 호스트 등록 상담 및 안내, 지역 오픈 알림 / 보유 기간: 상담 종료 후 1년(등록 시 계약 기간 동안). 동의를 거부할 수 있으나 거부 시 상담 신청이 제한됩니다.</details>
+        <label><input type="checkbox" name="marketing"> [선택] 이벤트·혜택 안내 수신에 동의합니다.</label>
+      </div>
+      <input type="hidden" name="calc" id="calcField">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn btn-primary" type="submit" id="submitBtn">사전등록 신청하기</button>
+      <p class="msg" id="msg" role="status"></p>
+      <div class="thanks" id="thanks"><b id="thanksT">신청이 접수되었습니다</b><span id="thanksS">담당 매니저가 곧 연락드리겠습니다.</span></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>주식회사 진심</b> · 대표 민종환 · 사업자등록번호 259-88-01614<br>경기도 고양시 덕양구 청초로 10, 지엘메트로시티 B동 1107호</p>
+    <p>고객센터 02-785-9994 (평일 09:00~18:00)<br><a href="/camping">캠핑카 호스트 모집</a> · <a href="https://vacar.co.kr">vacar.co.kr</a></p>
+  </div>
+</footer>
+
+<div class="sticky-cta"><a class="btn btn-line" href="#calc">수익 계산하기</a><a class="btn btn-primary" href="#apply">사전등록 신청</a></div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var fmt=function(n){return Math.round(n).toLocaleString('ko-KR')};
+  var num=function(el){return +String(el.value).replace(/[^\d]/g,'')||0};
+  var man=function(n){return fmt(n)+'만 원'};
+  var now=new Date(), NY=now.getFullYear(), NM=now.getMonth()+1;
+
+  // ---------- 상태 ----------
+  var S={type:null,fuel:'ice',upkeepTouched:false,step:1};
+  var steps=function(){return S.type==='new'?[1,2,3,5,6,7]:[1,2,3,4,5,6,7]};
+
+  // ---------- 차급·자격 ----------
+  function carClass(){
+    var cc=num($('cc'));
+    if(S.fuel==='ev') return {name:'전기차',limit:5,upkeep:300};
+    if(cc<=1000) return {name:'경형',limit:5,upkeep:250};
+    if(cc<=1600) return {name:'소형',limit:5,upkeep:400};
+    if(cc<=2000) return {name:'중형',limit:5,upkeep:400};
+    return {name:'대형',limit:8,upkeep:700};
+  }
+  function ageYears(){
+    if(S.type==='new') return 0;
+    var y=+$('regY').value,m=+$('regM').value;
+    return Math.max(0,((NY-y)*12+(NM-m))/12);
+  }
+  function verdict(){
+    var c=carClass(),y=+$('regY').value,m=+$('regM').value;
+    var endIdx=(y+c.limit)*12+(m-1), nowIdx=NY*12+(NM-1), left=endIdx-nowIdx;
+    var ey=Math.floor(endIdx/12), em=endIdx%12+1, end=ey+'년 '+em+'월';
+    if(!$('km').checked) return {k:'no',t:'등록이 어려워요',d:'주행거리 7만 km 이상인 차는 등록할 수 없습니다.'};
+    if(left<0) return {k:'no',t:'등록이 어려워요',d:c.name+' 승용차는 출고 '+c.limit+'년 이내만 등록할 수 있어요. 이 차는 '+end+'에 기한이 끝났습니다.'};
+    if(left<6) return {k:'soon',t:'등록 가능, 기한이 얼마 남지 않았어요',d:end+'까지 운영할 수 있어요. 등록에 3~4주가 걸리니 서둘러 신청하세요.'};
+    return {k:'ok',t:'등록할 수 있어요',d:c.name+' 기준 '+end+'까지 운영할 수 있습니다.'};
+  }
+  function renderVerdict(){
+    var v=verdict(),el=$('verdict');
+    el.className='verdict '+v.k;
+    el.innerHTML='<b></b><span></span>';
+    el.querySelector('b').textContent=v.t; el.querySelector('span').textContent=v.d;
+    if(v.k==='no'&&S.type==='own'){
+      var b=document.createElement('button'); b.type='button'; b.className='btn btn-line'; b.textContent='중고차를 사서 등록하기로 계산';
+      b.addEventListener('click',function(){choose('used');go(2)}); el.appendChild(b);
+    }
+    $('next').disabled=(v.k==='no');
+  }
+
+  // ---------- 세금 ----------
+  var BR=[[1400,.06,0],[5000,.15,126],[8800,.24,576],[15000,.35,1544],[30000,.38,1994],[50000,.40,2594],[100000,.42,3594],[Infinity,.45,6594]];
+  function T(x){ if(x<=0) return 0; for(var i=0;i<BR.length;i++){ if(x<=BR[i][0]) return (x*BR[i][1]-BR[i][2])*1.1; } return 0; } // 지방소득세 포함, 만 원
+  function carTaxSave(){
+    var cc=num($('cc')),yrs=ageYears(),nb,bz;
+    if(S.fuel==='ev'){nb=13*1.3; bz=2;}
+    else{
+      var r=cc<=1000?80:cc<=1600?140:200;
+      nb=r*cc*1.3/10000;
+      if(yrs>=3) nb*=1-Math.min(.5,.05*Math.floor(yrs-2));
+      bz=(cc<=1600?18:cc<=2500?19:24)*cc/10000;
+    }
+    return Math.max(0,nb-bz);
+  }
+
+  // ---------- 계산 ----------
+  function calc(daysOverride){
+    var price=num($('price')),days=daysOverride||+$('days').value,yrs=ageYears(),income=num({value:S.income||5000});
+    var k=S.type==='new'?1.15:yrs<3?1.0:yrs<5?.85:.7;
+    var M=price*0.0016*k*days*1.5, R=M*12;
+    var taxUp=T(income+R)-T(income), after=R-taxUp;
+    var E=num($('upkeep'))+price/4;
+    var incSave=T(income+R)-T(Math.max(0,income+R-E));
+    var ct=carTaxSave(), save=ct+incSave;
+    var vat=0,exc=0,acq=0;
+    if(S.type!=='own'){ vat=price/11; acq=price/1.1*0.03; if(S.type==='new') exc=Math.max(0,price*0.05-(S.fuel==='ev'?390:0)); }
+    var buy=vat+exc+acq, total=after+save+buy;
+    return {M:M,R:R,taxUp:taxUp,after:after,ct:ct,incSave:incSave,save:save,vat:vat,exc:exc,acq:acq,buy:buy,total:total,days:days};
+  }
+  function showResult(d){
+    var r=calc(d);
+    $('rTotal').textContent=fmt(r.total);
+    $('rRent').textContent=fmt(r.after);
+    $('rMonth').textContent=man(r.M); $('rYear').textContent=man(r.R);
+    $('rTaxUp').textContent='−'+man(r.taxUp); $('rAfter').textContent=man(r.after);
+    $('rSave').textContent=fmt(r.save); $('rCarTax').textContent=man(r.ct); $('rIncTax').textContent=man(r.incSave);
+    $('rBuy').textContent=fmt(r.buy); $('rVat').textContent=man(r.vat); $('rExcise').textContent=man(r.exc); $('rAcq').textContent=man(r.acq);
+    $('rowExcise').hidden=S.type!=='new';
+    $('buyBox').hidden=$('warnBuy').hidden=S.type==='own';
+    var tn={own:'보유 차량',new:'신차 구매',used:'중고차 구매'}[S.type];
+    $('calcField').value=tn+' / '+carClass().name+' / 차량가 '+fmt(num($('price')))+'만 / 월 '+r.days+'일 → 월 대여 매출 약 '+fmt(r.M)+'만, 첫해 합계 약 '+fmt(r.total)+'만';
+    var tf=document.querySelector('#applyForm input[name=type][value="'+{own:'보유 차량 등록',new:'신차 구매 후 등록',used:'중고차 구매 후 등록'}[S.type]+'"]');
+    if(tf) tf.checked=true;
+  }
+
+  // ---------- 단계 이동 ----------
+  function go(n){
+    S.step=n;
+    var list=steps(),idx=list.indexOf(n);
+    document.querySelectorAll('.q').forEach(function(q){q.hidden=+q.dataset.step!==n});
+    var done=n==='result';
+    $('result').hidden=!done; $('nav').hidden=done;
+    $('bar').style.width=(done?100:Math.round((idx+1)/list.length*100))+'%';
+    $('stepNo').textContent=done?'완료':(idx+1)+' / '+list.length;
+    $('prev').style.visibility=idx>0||done?'visible':'hidden';
+    $('next').textContent=idx===list.length-1?'결과 보기':'다음';
+    $('next').disabled=(n===1&&!S.type);
+    if(n===2){
+      var h={own:['지금 차 시세를 알려주세요','팔면 받을 수 있는 금액이에요. 엔카·KB차차차 시세를 참고하세요.'],new:['새 차 가격을 알려주세요','부가세를 포함한 최종 견적가를 넣어 주세요.'],used:['사려는 중고차 가격을 알려주세요','매매상사 판매가(부가세 포함)를 넣어 주세요.']}[S.type];
+      $('q2t').textContent=h[0]; $('q2h').textContent=h[1];
+    }
+    if(n===3) renderClass();
+    if(n===4) renderVerdict();
+    if(n===6&&!S.upkeepTouched) $('upkeep').value=fmt(carClass().upkeep);
+    if(done){ $('days2').value=$('days').value; $('days2Out').textContent=$('days').value+'일'; showResult(); }
+  }
+  function choose(t){
+    S.type=t;
+    document.querySelectorAll('.pick').forEach(function(p){p.classList.toggle('on',p.dataset.type===t)});
+    $('next').disabled=false;
+  }
+  function renderClass(){
+    var c=carClass();
+    $('ccWrap').hidden=S.fuel==='ev';
+    $('classOut').textContent=c.name+' 승용차 · 출고 '+c.limit+'년 이내 등록 가능';
+  }
+  $('next').addEventListener('click',function(){
+    var list=steps(),idx=list.indexOf(S.step);
+    if(idx===list.length-1) go('result'); else go(list[idx+1]);
+    $('diag').scrollIntoView({block:'start'});
+  });
+  $('prev').addEventListener('click',function(){
+    var list=steps();
+    if(S.step==='result'){go(list[list.length-1]);return;}
+    var idx=list.indexOf(S.step); if(idx>0) go(list[idx-1]);
+  });
+  $('restart').addEventListener('click',function(){S.type=null;document.querySelectorAll('.pick').forEach(function(p){p.classList.remove('on')});go(1)});
+  document.querySelectorAll('.pick').forEach(function(p){p.addEventListener('click',function(){choose(p.dataset.type);go(2)})});
+
+  // 입력 보조
+  ['price','cc','upkeep'].forEach(function(id){
+    $(id).addEventListener('input',function(){
+      var v=num($(id)); $(id).value=v?fmt(v):'';
+      if(id==='upkeep') S.upkeepTouched=true;
+      if(id==='cc') renderClass();
+    });
+  });
+  document.querySelectorAll('.chips').forEach(function(g){
+    g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+      g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+      if(g.dataset.for==='price') $('price').value=fmt(+b.dataset.v);
+      if(g.dataset.for==='income') S.income=+b.dataset.v;
+    })});
+  });
+  S.income=5000;
+  document.querySelectorAll('#fuel button').forEach(function(b){b.addEventListener('click',function(){
+    S.fuel=b.dataset.v; document.querySelectorAll('#fuel button').forEach(function(x){x.classList.toggle('on',x===b)}); renderClass();
+  })});
+  for(var y=NY;y>=NY-12;y--){var o=document.createElement('option');o.value=y;o.textContent=y+'년';$('regY').appendChild(o)}
+  for(var m=1;m<=12;m++){var o2=document.createElement('option');o2.value=m;o2.textContent=m+'월';$('regM').appendChild(o2)}
+  $('regY').value=NY-2; $('regM').value=NM;
+  ['regY','regM','km'].forEach(function(id){$(id).addEventListener('change',renderVerdict)});
+  $('days').addEventListener('input',function(){$('daysOut').textContent=$('days').value+'일'});
+  $('days2').addEventListener('input',function(){$('days2Out').textContent=$('days2').value+'일';$('days').value=$('days2').value;$('daysOut').textContent=$('days2').value+'일';showResult(+$('days2').value)});
+  go(1);
+
+  // ---------- 신청서 ----------
+  var form=$('applyForm'),msg=$('msg'),btn=$('submitBtn');
+  var inArea=function(){return ['경기','충남'].indexOf(form.region.value)>=0};
+  form.region.addEventListener('change',function(){ $('regionNote').hidden=!form.region.value||inArea(); });
+  var phone=$('phone');
+  phone.addEventListener('input',function(){
+    var d=phone.value.replace(/\D/g,'').slice(0,11);
+    phone.value=d.length<4?d:d.length<8?d.slice(0,3)+'-'+d.slice(3):d.slice(0,3)+'-'+d.slice(3,d.length-4)+'-'+d.slice(-4);
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); msg.textContent=''; msg.className='msg';
+    var miss=[];
+    if(!form.name.value.trim()) miss.push('이름');
+    if(!/^01[0-9]-?\d{3,4}-?\d{4}$/.test(form.phone.value.trim())) miss.push('휴대폰 번호');
+    if(!form.region.value) miss.push('지역');
+    if(!form.type.value) miss.push('등록 유형');
+    if(!form.privacy.checked) miss.push('개인정보 수집·이용 동의');
+    if(miss.length){msg.textContent=miss.join(', ')+' 항목을 확인해 주세요.';msg.classList.add('err');return;}
+    var data={}; new FormData(form).forEach(function(v,k){data[k]=v});
+    data.privacy=form.privacy.checked; data.marketing=form.marketing.checked; data.page=location.href; data.alert=!inArea();
+    btn.disabled=true; btn.textContent='신청하는 중…';
+    fetch('/api/apply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){if(!r.ok) throw 0; return r.json()})
+      .then(function(){
+        form.querySelectorAll('.f,.grid2,.agree,fieldset,#submitBtn,.region-note').forEach(function(el){el.style.display='none'});
+        if(data.alert){$('thanksT').textContent='지역 오픈 알림이 신청되었습니다';$('thanksS').textContent='허가 지역이 늘어나면 가장 먼저 연락드리겠습니다.';}
+        $('thanks').style.display='block';
+      })
+      .catch(function(){msg.textContent='신청이 전송되지 않았습니다. 잠시 후 다시 시도하시거나 02-785-9994로 전화해 주세요.';msg.classList.add('err');btn.disabled=false;btn.textContent='사전등록 신청하기'});
+  });
+})();
+</script>
+</body>
+</html>
