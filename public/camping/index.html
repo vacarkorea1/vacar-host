@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캠핑카 호스트 모집 | 바카르</title>
+<meta name="description" content="세워 둔 캠핑카로 매달 수익을 만드세요. 전국 9개 위탁지점이 출차·반납·청소를 대신하고, 등록 대행비 100만 원은 무료(선착순 100대)입니다.">
+<meta property="og:title" content="캠핑카 호스트 모집 | 바카르">
+<meta property="og:description" content="세워 둔 캠핑카, 운영은 바카르가 합니다. 바카르 호스트 실제 매출을 확인해 보세요.">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://s3-rms-production.s3.amazonaws.com/static/img/favicon/favicon-32x32.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --navy:#161718; --orange:#2774F6; --ink:#161718; --mid:#7C7F87;
+  --line:#E6E7EB; --sky:#F5F5F7; --paper:#FFF2E4;
+  --blue:#2774F6; --blue-deep:#1E5FD0; --pastel-sky:#E6F5FF; --pastel-blue:#EDF5FE; --peach:#FFF2E4; --white:#FFFFFF; --orange-soft:#FFF1EE;
+  --wrap:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--white);line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.num{font-variant-numeric:tabular-nums}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.top img{height:26px;width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:700;border-radius:10px;padding:14px 22px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:#E02A07}
+.btn-line{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-line:hover{background:var(--sky)}
+.btn-sm{padding:9px 16px;font-size:15px}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:0;bottom:0;width:46%;
+  background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.06) 46px 50px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding-top:72px;padding-bottom:72px;align-items:center}
+.badge{display:inline-block;font-size:14px;font-weight:600;color:#C9CCF2;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 12px;margin-bottom:22px}
+.hero h1{font-size:clamp(34px,5.2vw,56px);line-height:1.18;font-weight:800;letter-spacing:-.025em}
+.hero h1 .road{display:block;color:var(--orange)}
+.hero p.lead{margin-top:20px;font-size:18px;color:#D6D8F3;max-width:30em}
+.hero .ctas{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn-line:hover{background:rgba(255,255,255,.08)}
+.ledger{background:#fff;color:var(--ink);border-radius:16px;padding:22px 22px 14px;box-shadow:0 24px 48px rgba(0,0,40,.35)}
+.ledger h2{font-size:15px;font-weight:700;color:var(--mid);margin-bottom:8px}
+.ledger ol{list-style:none}
+.ledger li{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-top:1px dashed var(--line)}
+.ledger li:first-child{border-top:0}
+.ledger .who{font-size:15px}
+.ledger .who b{display:block;font-size:17px}
+.ledger .amt{font-size:28px;font-weight:800;color:var(--orange)}
+.ledger .amt small{font-size:14px;font-weight:600;color:var(--mid);margin-left:2px}
+.ledger .cap{font-size:13px;color:var(--mid);padding-top:8px;border-top:1px solid var(--line)}
+
+/* offer strip */
+.offer{border-bottom:1px solid var(--line)}
+.offer .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.offer div.item{padding:28px 24px;border-left:1px solid var(--line)}
+.offer div.item:first-child{border-left:0;padding-left:0}
+.offer strong{display:block;font-size:22px;font-weight:800;color:var(--navy)}
+.offer span{font-size:15px;color:var(--mid)}
+
+/* sections */
+section.block{padding:88px 0}
+section.block.alt{background:var(--sky)}
+.block h2{font-size:clamp(26px,3.4vw,36px);line-height:1.3;font-weight:800;letter-spacing:-.02em;color:var(--navy);max-width:22em}
+.block .intro{margin-top:14px;font-size:17px;color:var(--mid);max-width:38em}
+
+/* operation compare */
+.ops{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--navy);border-radius:14px;overflow:hidden}
+.ops > div{padding:30px 28px;background:#fff}
+.ops > div + div{border-left:2px solid var(--navy);background:var(--navy);color:#fff}
+.ops h3{font-size:21px;font-weight:800;margin-bottom:6px}
+.ops .sub{font-size:15px;color:var(--mid);margin-bottom:18px}
+.ops > div + div .sub{color:#C9CCF2}
+.ops ul{list-style:none}
+.ops li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;display:flex;justify-content:space-between;gap:12px}
+.ops > div + div li{border-top-color:rgba(255,255,255,.18)}
+.ops li em{font-style:normal;font-weight:700}
+.ops .tag{display:inline-block;margin-top:18px;font-size:14px;font-weight:700;background:var(--orange);color:#fff;border-radius:6px;padding:4px 10px}
+.note{margin-top:14px;font-size:14px;color:var(--mid)}
+
+/* revenue */
+.hosts{margin-top:40px;border-top:2px solid var(--navy)}
+.host{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line)}
+.host.head{padding:12px 4px;font-size:14px;color:var(--mid);font-weight:600}
+.host .name b{font-size:19px;font-weight:800;color:var(--navy)}
+.host .name span{display:block;font-size:14px;color:var(--mid)}
+.host .v{text-align:right;font-size:22px;font-weight:700}
+.host .v.main{font-size:30px;font-weight:800;color:var(--orange)}
+.host .v small{font-size:14px;color:var(--mid);font-weight:600;margin-left:2px}
+.host .v .mo{display:block;font-size:13px;color:var(--mid);font-weight:500}
+.host.head .v{font-size:14px;font-weight:600}
+.fine{margin-top:16px;font-size:13px;color:var(--mid);line-height:1.7}
+
+/* calculator */
+.calc{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.calc .inputs,.calc .out{background:#fff;border-radius:14px;padding:28px;border:1px solid var(--line)}
+.field{margin-bottom:26px}
+.field:last-child{margin-bottom:0}
+.field label{display:flex;justify-content:space-between;font-weight:700;margin-bottom:10px}
+.field label output{color:var(--orange);font-weight:800}
+.field .hint{font-size:13px;color:var(--mid);margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--orange);height:28px}
+.calc .out{background:var(--navy);color:#fff;border:0}
+.out dl{display:grid;gap:0}
+.out .row{padding:16px 0;border-top:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.out .row:first-child{border-top:0;padding-top:0}
+.out dt{font-size:15px;color:#C9CCF2}
+.out dd{font-size:26px;font-weight:800}
+.out .row.big dd{font-size:38px;color:#fff}
+.out .row.big dd span{color:var(--orange)}
+.out p{margin-top:16px;font-size:13px;color:#C9CCF2;line-height:1.7}
+
+/* insurance */
+.ins{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;background:#fff}
+.ins div{padding:24px 22px;border-left:1px solid var(--line)}
+.ins div:first-child{border-left:0}
+.ins b{display:block;font-size:20px;font-weight:800;color:var(--navy)}
+.ins span{font-size:14px;color:var(--mid)}
+
+/* steps */
+.steps{margin-top:40px;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative}
+.steps li{counter-increment:s;padding:0 12px 0 0;position:relative}
+.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#fff;border:2px solid var(--navy);color:var(--navy);font-weight:800;margin-bottom:14px;position:relative;z-index:1}
+.steps li.us::before{background:var(--orange);border-color:var(--orange);color:#fff}
+.steps::before{content:"";position:absolute;left:20px;right:40px;top:19px;border-top:2px dashed var(--navy);opacity:.35}
+.steps b{display:block;font-size:16px}
+.steps span{font-size:14px;color:var(--mid)}
+
+/* eligibility */
+.elig{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.elig div{border-top:3px solid var(--navy);padding-top:16px}
+.elig dt{font-size:14px;color:var(--mid)}
+.elig dd{font-size:19px;font-weight:800;color:var(--navy);margin-top:4px}
+.elig dd span{display:block;font-size:14px;font-weight:500;color:var(--mid)}
+
+/* perks */
+.perks{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.perks div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.perks b{display:block;font-size:19px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.perks p{font-size:15px;color:var(--mid)}
+
+/* faq */
+.faq{margin-top:32px;border-top:2px solid var(--navy)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 4px;font-size:17px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:10px;top:50%;width:10px;height:10px;border-right:2px solid var(--navy);border-bottom:2px solid var(--navy);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq .a{padding:0 4px 22px;color:var(--mid);font-size:16px;max-width:48em}
+
+/* form */
+.apply{background:var(--navy);color:#fff}
+.apply .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.apply h2{color:#fff}
+.apply .intro{color:#C9CCF2}
+.apply ul.benefit{list-style:none;margin-top:28px}
+.apply ul.benefit li{padding:12px 0;border-top:1px solid rgba(255,255,255,.18);font-size:16px;padding-left:28px;position:relative}
+.apply ul.benefit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:7px;border-left:2.5px solid var(--orange);border-bottom:2.5px solid var(--orange);transform:rotate(-45deg)}
+.apply .contact{margin-top:28px;font-size:15px;color:#C9CCF2}
+.apply .contact b{color:#fff}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:32px}
+.f{margin-bottom:18px}
+.f label,.f legend{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
+.f label i,.f legend i{color:var(--orange);font-style:normal}
+.f input[type=text],.f input[type=tel],.f input[type=email],.f select,.f textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(0,0,95,.12)}
+.f textarea{min-height:90px;resize:vertical}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+fieldset{border:0}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choices.three{grid-template-columns:repeat(3,1fr)}
+.choices label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:12px;font-weight:500;font-size:15px;cursor:pointer;margin:0}
+.choices input{accent-color:var(--navy);width:18px;height:18px}
+.choices label:has(input:checked){border-color:var(--navy);background:var(--sky);font-weight:700}
+.agree{font-size:14px;color:var(--mid);margin:6px 0 10px}
+.agree label{display:flex;gap:8px;align-items:flex-start;font-weight:500;cursor:pointer}
+.agree input{margin-top:4px;accent-color:var(--navy);width:16px;height:16px;flex:none}
+.agree details{margin:4px 0 10px 24px;font-size:13px}
+.agree summary{cursor:pointer;text-decoration:underline}
+form .btn{width:100%;margin-top:8px;font-size:17px;padding:16px}
+.msg{margin-top:12px;font-size:15px;font-weight:600}
+.msg.err{color:#C41E00}
+.thanks{display:none;text-align:center;padding:20px 0}
+.thanks b{display:block;font-size:22px;color:var(--navy);margin-bottom:8px}
+.cond{display:none}
+.cond.open{display:block}
+
+footer{background:#0A0A3C;color:#9EA2C9;font-size:14px;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#fff}
+footer p{line-height:1.8}
+
+.sticky-cta{display:none}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:48px}
+  .hero::after{width:70%}
+  .offer .wrap{grid-template-columns:1fr}
+  .offer div.item{border-left:0;border-top:1px solid var(--line);padding:18px 0}
+  .offer div.item:first-child{border-top:0}
+  .ops{grid-template-columns:1fr}
+  .ops > div + div{border-left:0;border-top:2px solid var(--navy)}
+  .host{grid-template-columns:1fr 1fr;gap:10px 12px}
+  .host .name{grid-column:1/-1}
+  .host .v{text-align:left}
+  .host.head{display:none}
+  .host .v::before{content:attr(data-label);display:block;font-size:13px;color:var(--mid);font-weight:500}
+  .calc,.perks,.apply .wrap{grid-template-columns:1fr}
+  .ins{grid-template-columns:1fr 1fr}
+  .ins div:nth-child(3){border-left:0}
+  .ins div:nth-child(n+3){border-top:1px solid var(--line)}
+  .steps{grid-template-columns:1fr;gap:18px}
+  .steps::before{left:19px;right:auto;top:20px;bottom:20px;border-top:0;border-left:2px dashed var(--navy)}
+  .steps li{display:grid;grid-template-columns:40px 1fr;column-gap:14px;padding:0}
+  .steps li::before{margin:0;grid-row:span 2}
+  .elig{grid-template-columns:1fr 1fr}
+  section.block{padding:64px 0}
+  .sticky-cta{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);z-index:9}
+  .sticky-cta .btn{width:100%}
+  body{padding-bottom:76px}
+}
+@media (max-width:520px){
+  .grid2,.choices.three{grid-template-columns:1fr}
+  form{padding:22px}
+  .ledger .amt{font-size:24px}
+}
+
+/* 앱 파스텔 톤 (vacar.co.kr 앱 홈 카드 색상 기준) */
+.btn-primary{background:var(--blue)}
+.btn-primary:hover{background:var(--blue-deep)}
+:focus-visible{outline-color:var(--blue)}
+.hero{background:var(--peach);color:var(--ink)}
+.hero::after{display:none}
+.badge{color:#8A5A2B;border-color:#F3D9BC;background:#FFF8F0}
+.hero h1{color:var(--ink)}
+.hero h1 .road{color:var(--ink)}
+.hero p.lead{color:#5E5A55}
+.hero .btn-line{background:#fff;color:var(--ink);border-color:#fff}
+.hero .btn-line:hover{background:#FFF8F0}
+.ledger{box-shadow:none;border:0;border-radius:20px}
+.ledger .amt,.host .v.main{color:var(--blue)}
+.offer strong{color:var(--ink)}
+.block h2{color:var(--ink)}
+.ops{border:0;gap:12px;overflow:visible}
+.ops > div{background:var(--sky);border-radius:20px}
+.ops > div + div{border-left:0;background:var(--pastel-sky);color:var(--ink)}
+.ops > div + div .sub{color:var(--mid)}
+.ops > div + div li{border-top-color:#C9E4FD}
+.ops .tag{background:#fff;color:var(--blue);border:1px solid #C9E4FD}
+.hosts,.faq{border-top:1px solid var(--ink)}
+.host .name b{color:var(--ink)}
+.field label output{color:var(--blue)}
+input[type=range]{accent-color:var(--blue)}
+.calc .inputs{border:0;background:var(--sky);border-radius:20px}
+.calc .out{background:var(--pastel-blue);color:var(--ink);border:0;border-radius:20px}
+.out .row{border-top-color:#C9E4FD}
+.out dt,.out p{color:var(--mid)}
+.out .row.big dd{color:var(--ink)}
+.out .row.big dd span{color:var(--blue)}
+section.block.alt .calc .inputs,section.block.alt .perks div,section.block.alt .ins{background:#fff}
+.ins{border:0;border-radius:20px;background:var(--sky)}
+.ins b,.elig dd,.perks b{color:var(--ink)}
+.steps li::before{border:1.5px solid #C9E4FD;color:var(--blue);background:#fff}
+.steps li.us::before{background:var(--blue);border-color:var(--blue);color:#fff}
+.steps::before{border-top-color:#C9E4FD;opacity:1}
+.elig div{border-top:2px solid var(--ink)}
+.perks div{border:0;border-radius:20px}
+.faq summary::after{border-color:var(--mid)}
+.apply{background:var(--peach);color:var(--ink)}
+.apply h2{color:var(--ink)}
+.apply .intro,.apply .contact{color:#5E5A55}
+.apply .contact b{color:var(--ink)}
+.apply ul.benefit li{border-top-color:#F3D9BC}
+.apply ul.benefit li::before{border-color:var(--blue)}
+form{border:0;border-radius:20px}
+.f label i,.f legend i{color:#F94239}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(39,116,246,.15)}
+.choices input,.agree input{accent-color:var(--blue)}
+.choices label:has(input:checked){border-color:var(--blue);background:var(--pastel-blue)}
+.thanks b{color:var(--ink)}
+footer{background:#F5F5F7;color:var(--mid);border-top:1px solid var(--line)}
+footer b{color:var(--ink)}
+@media (max-width:760px){.ops > div + div{border-top:0}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="https://vacar.co.kr" aria-label="바카르 홈"><img src="https://s3-rms-production.s3.amazonaws.com/static/img/common/logo_wide.webp" alt="VACAR"></a>
+    <a class="btn btn-primary btn-sm" href="#apply">사전등록 신청</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge">산업통상자원부 규제특례 · 국내 최초 캠핑카 공유 플랫폼</span>
+      <h1>세워 둔 캠핑카,<span class="road">운영은 바카르가 합니다</span></h1>
+      <p class="lead">안 쓰는 날에는 빌려주고 수익을 받으세요. 출차·반납·청소는 전국 위탁지점이 대신하고, 호스트님은 정산만 확인하면 됩니다.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#apply">사전등록 신청하기</a>
+        <a class="btn btn-line" href="#calc">예상 매출 계산하기</a>
+      </div>
+    </div>
+    <aside class="ledger" aria-labelledby="ledger-title">
+      <h2 id="ledger-title">바카르 호스트 월평균 매출 (2026년 1~11월)</h2>
+      <ol>
+        <li><span class="who"><b>충북 청주 A 호스트</b>운영 8개월</span><span class="amt num">372<small>만 원</small></span></li>
+        <li><span class="who"><b>충남 천안 B 호스트</b>운영 4개월</span><span class="amt num">290<small>만 원</small></span></li>
+        <li><span class="who"><b>경기 포천 C 호스트</b>운영 5개월</span><span class="amt num">243<small>만 원</small></span></li>
+      </ol>
+      <p class="cap">수수료를 빼기 전 고객 결제금액(부가세 포함) 기준</p>
+    </aside>
+  </div>
+</section>
+
+<div class="offer">
+  <div class="wrap">
+    <div class="item"><strong>등록 대행비 100만 원 무료</strong><span>선착순 100대 · 기본 서류만 주시면 바카르가 대행</span></div>
+    <div class="item"><strong>전국 9개 위탁지점</strong><span>출차·반납·청소·점검을 지점이 대신 운영</span></div>
+    <div class="item"><strong>플랫폼 수수료 20%</strong><span>등록비·월회비 없음 · 결제 수수료 별도</span></div>
+  </div>
+</div>
+
+<section class="block" id="ops">
+  <div class="wrap">
+    <h2>직접 운영하셔도, 맡기셔도 됩니다</h2>
+    <p class="intro">캠핑카는 출차 설명과 반납 점검에 손이 많이 갑니다. 바카르는 호스트님이 직접 운영하는 방식과 가까운 위탁지점에 맡기는 방식 중 고를 수 있습니다.</p>
+    <div class="ops">
+      <div>
+        <h3>직접 운영</h3>
+        <p class="sub">내 차고지에서 직접 인도하는 방식</p>
+        <ul>
+          <li><span>예약 접수·결제·고객 응대</span><em>바카르</em></li>
+          <li><span>출차·사용법 설명·반납</span><em>호스트님</em></li>
+          <li><span>청소·소모품 관리</span><em>호스트님</em></li>
+          <li><span>정산(매월 10일)</span><em>바카르</em></li>
+        </ul>
+      </div>
+      <div>
+        <h3>위탁지점 운영</h3>
+        <p class="sub">가까운 바카르 지점에 차를 맡기는 방식</p>
+        <ul>
+          <li><span>예약 접수·결제·고객 응대</span><em>바카르</em></li>
+          <li><span>출차·사용법 설명·반납</span><em>위탁지점</em></li>
+          <li><span>청소·점검·정비 연결</span><em>위탁지점</em></li>
+          <li><span>정산(매월 10일)</span><em>바카르</em></li>
+        </ul>
+        <span class="tag">전국 9개 지점</span>
+      </div>
+    </div>
+    <p class="note">위탁 운영 시 위탁 운영 수수료가 별도로 있으며, 지점과 차량에 따라 상담 시 안내해 드립니다.</p>
+  </div>
+</section>
+
+<section class="block alt" id="revenue">
+  <div class="wrap">
+    <h2>세워만 두던 캠핑카, 한 달에 이만큼 벌었습니다</h2>
+    <p class="intro">바카르 호스트님들의 실제 매출입니다. 한 달 최고 매출은 673만 원, 상위 호스트의 월평균 매출은 180~372만 원입니다.</p>
+    <div class="hosts" role="table" aria-label="바카르 호스트 실제 매출">
+      <div class="host head" role="row"><span role="columnheader">호스트</span><span class="v" role="columnheader">월평균 매출</span><span class="v" role="columnheader">최고 월 매출</span><span class="v" role="columnheader">누적 매출</span></div>
+      <div class="host" role="row"><span class="name" role="cell"><b>A 호스트</b><span>충북 청주 · 운영 8개월</span></span><span class="v main num" role="cell" data-label="월평균 매출">372<small>만 원</small></span><span class="v num" role="cell" data-label="최고 월 매출">673<small>만 원</small><span class="mo">8월</span></span><span class="v num" role="cell" data-label="누적 매출">2,972<small>만 원</small></span></div>
+      <div class="host" role="row"><span class="name" role="cell"><b>B 호스트</b><span>충남 천안 · 운영 4개월</span></span><span class="v main num" role="cell" data-label="월평균 매출">290<small>만 원</small></span><span class="v num" role="cell" data-label="최고 월 매출">462<small>만 원</small><span class="mo">8월</span></span><span class="v num" role="cell" data-label="누적 매출">1,162<small>만 원</small></span></div>
+      <div class="host" role="row"><span class="name" role="cell"><b>C 호스트</b><span>경기 포천 · 운영 5개월</span></span><span class="v main num" role="cell" data-label="월평균 매출">243<small>만 원</small></span><span class="v num" role="cell" data-label="최고 월 매출">560<small>만 원</small><span class="mo">8월</span></span><span class="v num" role="cell" data-label="누적 매출">1,214<small>만 원</small></span></div>
+      <div class="host" role="row"><span class="name" role="cell"><b>D 호스트</b><span>경남 창원 · 운영 11개월</span></span><span class="v main num" role="cell" data-label="월평균 매출">239<small>만 원</small></span><span class="v num" role="cell" data-label="최고 월 매출">418<small>만 원</small><span class="mo">6월</span></span><span class="v num" role="cell" data-label="누적 매출">2,624<small>만 원</small></span></div>
+      <div class="host" role="row"><span class="name" role="cell"><b>E 호스트</b><span>경기 용인 · 운영 6개월</span></span><span class="v main num" role="cell" data-label="월평균 매출">230<small>만 원</small></span><span class="v num" role="cell" data-label="최고 월 매출">568<small>만 원</small><span class="mo">8월</span></span><span class="v num" role="cell" data-label="누적 매출">1,377<small>만 원</small></span></div>
+      <div class="host" role="row"><span class="name" role="cell"><b>F 호스트</b><span>충남 천안 · 운영 11개월</span></span><span class="v main num" role="cell" data-label="월평균 매출">180<small>만 원</small></span><span class="v num" role="cell" data-label="최고 월 매출">605<small>만 원</small><span class="mo">8월</span></span><span class="v num" role="cell" data-label="누적 매출">1,983<small>만 원</small></span></div>
+    </div>
+    <p class="fine">※ 2026년 1월~11월. 매출은 바카르 수수료를 빼기 전 고객 결제금액(부가세 포함) 기준이며, 월평균은 매출이 발생한 달 기준입니다.<br>※ 상위 호스트 사례이며, 실제 매출은 차량·지역·운영 방식·시기에 따라 달라질 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="block" id="calc">
+  <div class="wrap">
+    <h2>내 캠핑카는 얼마나 벌 수 있을까요?</h2>
+    <p class="intro">1박 대여료와 한 달에 빌려줄 수 있는 날을 움직여 보세요. 캠핑카를 새로 사서 등록하면 구매 비용도 줄어듭니다.</p>
+    <div class="calc">
+      <div class="inputs">
+        <div class="field">
+          <label for="rate">1박 대여료 <output id="rateOut" class="num" for="rate">25만 원</output></label>
+          <input id="rate" type="range" min="15" max="50" step="1" value="25" aria-describedby="rateHint">
+          <p class="hint" id="rateHint">바카르 캠핑카는 대부분 1박 20~35만 원대입니다.</p>
+        </div>
+        <div class="field">
+          <label for="nights">한 달 대여 박수 <output id="nightsOut" class="num" for="nights">8박</output></label>
+          <input id="nights" type="range" min="1" max="20" step="1" value="8" aria-describedby="nightsHint">
+          <p class="hint" id="nightsHint">주말 위주로 운영하면 월 6~10박이 일반적입니다.</p>
+        </div>
+        <div class="field">
+          <label for="price">캠핑카 구매가 <output id="priceOut" class="num" for="price">8,000만 원</output></label>
+          <input id="price" type="range" min="3000" max="15000" step="100" value="8000" aria-describedby="priceHint">
+          <p class="hint" id="priceHint">새로 사서 등록할 때 받는 부가세 환급을 계산합니다(부가세 포함 가격).</p>
+        </div>
+      </div>
+      <div class="out" aria-live="polite">
+        <dl>
+          <div class="row big"><dt>예상 월 매출</dt><dd class="num"><span id="mRev">200</span>만 원</dd></div>
+          <div class="row"><dt>예상 연 매출</dt><dd class="num"><span id="yRev">2,400</span>만 원</dd></div>
+          <div class="row"><dt>구매 시 부가세 환급</dt><dd class="num"><span id="vat">727</span>만 원</dd></div>
+        </dl>
+        <p>매출은 1박 대여료 × 대여 박수로 계산한 추정치이며, 수수료를 빼기 전 금액입니다. 부가세 환급은 사업자로 세금계산서를 받아 구매한 경우이며, 취득세 감면·자동차세 감면은 별도입니다. 정확한 금액은 상담 시 안내해 드립니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="insurance">
+  <div class="wrap">
+    <h2>캠핑카 공유 전용 영업용 보험으로 운영합니다</h2>
+    <p class="intro">모든 바카르 캠핑카는 DB손해보험 영업용 보험에 가입합니다. 이용자는 따로 보험에 가입하지 않고, 보험료는 대여료에 포함되어 있습니다.</p>
+    <div class="ins">
+      <div><b>대인 무한</b><span>대인배상 1인당 무한</span></div>
+      <div><b>대물 최대 10억</b><span>가입 조건에 따라 다름</span></div>
+      <div><b>만 26세 이상</b><span>누구나 운전 가능</span></div>
+      <div><b>긴급출동</b><span>연 6회 포함</span></div>
+    </div>
+    <p class="note">보험료는 캠핑카 차종과 연식에 따라 다르며, 상담 시 견적을 안내해 드립니다. 보험 가입은 바카르 제휴 대리점(SIMG)을 통해 진행합니다.</p>
+  </div>
+</section>
+
+<section class="block" id="steps">
+  <div class="wrap">
+    <h2>복잡한 등록은 바카르가 대신합니다</h2>
+    <p class="intro">기본 서류만 주시면 자동차대여사업 등록부터 운영 개시 신고까지 바카르가 대행합니다. 대행비 100만 원은 선착순 100대까지 무료입니다. 보통 3~4주가 걸립니다.</p>
+    <ol class="steps">
+      <li><b>사전등록 신청</b><span>1분이면 끝나요</span></li>
+      <li><b>매니저 상담</b><span>수익·운영 방식 안내</span></li>
+      <li><b>기본 서류 전달</b><span>등록증·신분증 등</span></li>
+      <li class="us"><b>등록 대행</b><span>대여사업·사업자 등록</span></li>
+      <li class="us"><b>보험·번호판</b><span>영업용 보험, 번호판 교체</span></li>
+      <li><b>운영 시작</b><span>예약 오픈</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block alt" id="eligibility">
+  <div class="wrap">
+    <h2>이런 캠핑카를 등록할 수 있습니다</h2>
+    <dl class="elig">
+      <div><dt>차량</dt><dd>최초등록 3년 이내<span>3.5톤 이하 소형특수 캠핑카</span></dd></div>
+      <div><dt>지역</dt><dd>전국 어디서나<span>지역 제한 없음</span></dd></div>
+      <div><dt>명의</dt><dd>개인·기업·공공기관<span>사업자등록 필요</span></dd></div>
+      <div><dt>대수</dt><dd>최대 2대<span>1명(법인)당</span></dd></div>
+    </dl>
+    <p class="note">아직 캠핑카를 구매하기 전이라도 사전등록할 수 있습니다. 구매할 모델과 시기를 알려주시면 구매 단계부터 함께 안내해 드립니다.</p>
+    <div class="perks">
+      <div><b>세무 대행 제휴</b><p>제휴사 주환세무회계가 부가세·종합소득세 신고와 장부 작성을 도와드립니다.</p></div>
+      <div><b>호스트 추천 보상 50만 원</b><p>소개해 주신 분이 호스트 등록을 마치면 추천해 주신 호스트님께 50만 원을 드립니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>영업용으로 등록하면 제가 캠핑을 못 가나요?</summary><div class="a">아닙니다. 등록 후에도 호스트님이 자유롭게 쓰실 수 있습니다. 쓰실 날은 예약 불가일로 막아 두시면, 비어 있는 날에만 예약이 들어옵니다.</div></details>
+      <details><summary>등록비나 월회비가 있나요?</summary><div class="a">등록비와 월회비는 없습니다. 대여가 발생하면 플랫폼 수수료 20%만 정산 시 차감하며, 결제 수수료는 별도입니다. 등록 대행비 100만 원은 선착순 100대까지 무료입니다.</div></details>
+      <details><summary>위탁지점에 맡기면 비용이 얼마나 드나요?</summary><div class="a">위탁 운영 시 지점이 출차·반납·청소·점검을 대신하며, 위탁 운영 수수료가 별도로 있습니다. 지점과 차량에 따라 다르므로 상담 시 안내해 드립니다.</div></details>
+      <details><summary>자동차대여사업 등록이 어렵지 않나요?</summary><div class="a">기본 서류만 주시면 바카르가 관할 시청 등록, 사업자 등록, 번호판 교체, 운영 개시 신고까지 대행합니다. 보통 3~4주가 걸립니다.</div></details>
+      <details><summary>보험료는 얼마인가요?</summary><div class="a">DB손해보험 영업용 보험이며, 캠핑카 차종과 연식에 따라 다릅니다. 상담 시 견적을 안내해 드리고, 보험 가입은 제휴 대리점을 통해 진행합니다. 보험료는 사업 경비로 처리할 수 있습니다.</div></details>
+      <details><summary>이용자가 차를 더럽히거나 망가뜨리면 어떻게 하나요?</summary><div class="a">대여 전후 사진을 기준으로 확인하고, 바카르 이용 규정에 따라 이용자에게 청소비·수리비와 패널티를 청구합니다. 사고는 영업용 보험으로 처리합니다.</div></details>
+      <details><summary>정산은 언제 받나요?</summary><div class="a">매월 1일부터 말일까지 반납이 끝난 예약을 모아 다음 달 10일에 정산해 드립니다.</div></details>
+      <details><summary>캠핑카를 사기 전인데 신청할 수 있나요?</summary><div class="a">가능합니다. 구매 예정 모델과 시기를 남겨주시면 매니저가 구매 단계부터 안내해 드립니다. 영업용으로 등록하면 부가세 환급과 취득세 감면을 받을 수 있어, 구매 전에 상담받으시는 것이 좋습니다.</div></details>
+      <details><summary>한 사람이 몇 대까지 등록할 수 있나요?</summary><div class="a">1명(법인)당 최대 2대까지 등록할 수 있습니다.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="block apply" id="apply">
+  <div class="wrap">
+    <div>
+      <h2>사전등록 신청</h2>
+      <p class="intro">신청해 주시면 담당 매니저가 연락드립니다. 상담은 무료이고, 등록 여부는 상담 후에 정하시면 됩니다.</p>
+      <ul class="benefit">
+        <li>등록 대행비 100만 원 무료 (선착순 100대)</li>
+        <li>전국 9개 위탁지점 운영 상담</li>
+        <li>DB손해보험 영업용 보험 안내</li>
+        <li>등록 의무 없는 무료 상담</li>
+      </ul>
+      <p class="contact">전화 상담 <b>02-785-9994</b> (평일 오전 9시~오후 6시)<br>카카오톡 채널 <b>'바카르'</b></p>
+    </div>
+    <form id="applyForm" novalidate>
+      <div class="grid2">
+        <div class="f"><label for="name">이름 <i>*</i></label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="f"><label for="phone">휴대폰 번호 <i>*</i></label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" required></div>
+      </div>
+      <div class="grid2">
+        <div class="f"><label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="f"><label for="region">지역 <i>*</i></label>
+          <select id="region" name="region" required>
+            <option value="">선택해 주세요</option>
+            <option>서울</option><option>경기</option><option>인천</option><option>강원</option><option>충북</option><option>충남</option><option>대전</option><option>세종</option><option>경북</option><option>경남</option><option>대구</option><option>울산</option><option>부산</option><option>전북</option><option>전남</option><option>광주</option><option>제주</option>
+          </select>
+        </div>
+      </div>
+      <fieldset class="f">
+        <legend>등록 유형 <i>*</i></legend>
+        <div class="choices">
+          <label><input type="radio" name="type" value="보유 중인 캠핑카 등록" required> 가지고 있는 캠핑카</label>
+          <label><input type="radio" name="type" value="구매 후 등록"> 사서 등록할 예정</label>
+        </div>
+      </fieldset>
+      <div class="f cond" id="modelField"><label for="model">캠핑카 모델·연식</label><input id="model" name="model" type="text" placeholder="예: 베스트U 2025년식"></div>
+      <fieldset class="f">
+        <legend>희망 운영 방식</legend>
+        <div class="choices three">
+          <label><input type="radio" name="ops" value="직접 운영"> 직접 운영</label>
+          <label><input type="radio" name="ops" value="위탁지점 운영"> 위탁지점</label>
+          <label><input type="radio" name="ops" value="상담 후 결정" checked> 상담 후 결정</label>
+        </div>
+      </fieldset>
+      <fieldset class="f">
+        <legend>명의 유형 <i>*</i></legend>
+        <div class="choices three">
+          <label><input type="radio" name="owner" value="개인" required> 개인</label>
+          <label><input type="radio" name="owner" value="기업"> 기업</label>
+          <label><input type="radio" name="owner" value="공공기관"> 공공기관</label>
+        </div>
+      </fieldset>
+      <div class="f"><label for="memo">문의 사항</label><textarea id="memo" name="memo"></textarea></div>
+      <div class="agree">
+        <label><input type="checkbox" name="privacy" required> [필수] 개인정보 수집·이용에 동의합니다.</label>
+        <details><summary>내용 보기</summary>수집 항목: 이름, 휴대폰 번호, 이메일, 지역, 차량 정보, 문의 내용 / 목적: 호스트 등록 상담 및 안내 / 보유 기간: 상담 종료 후 1년(등록 시 계약 기간 동안). 동의를 거부할 수 있으나 거부 시 상담 신청이 제한됩니다.</details>
+        <label><input type="checkbox" name="marketing"> [선택] 이벤트·혜택 안내 수신에 동의합니다.</label>
+      </div>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn btn-primary" type="submit" id="submitBtn">사전등록 신청하기</button>
+      <p class="msg" id="msg" role="status"></p>
+      <div class="thanks" id="thanks"><b>신청이 접수되었습니다</b>담당 매니저가 곧 연락드리겠습니다.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>주식회사 진심</b> · 대표 민종환 · 사업자등록번호 259-88-01614<br>경기도 고양시 덕양구 청초로 10, 지엘메트로시티 B동 1107호</p>
+    <p>고객센터 02-785-9994 (평일 09:00~18:00)<br><a href="https://vacar.co.kr">vacar.co.kr</a></p>
+  </div>
+</footer>
+
+<div class="sticky-cta"><a class="btn btn-primary" href="#apply">사전등록 신청하기</a></div>
+
+<script>
+(function(){
+  var fmt=function(n){return Math.round(n).toLocaleString('ko-KR')};
+  var rate=document.getElementById('rate'),nights=document.getElementById('nights'),price=document.getElementById('price');
+  function calc(){
+    var r=+rate.value,n=+nights.value,p=+price.value;
+    document.getElementById('rateOut').textContent=r+'만 원';
+    document.getElementById('nightsOut').textContent=n+'박';
+    document.getElementById('priceOut').textContent=(p>=10000?(Math.floor(p/10000)+'억 '+(p%10000?fmt(p%10000)+'만 원':'원')):fmt(p)+'만 원');
+    document.getElementById('mRev').textContent=fmt(r*n);
+    document.getElementById('yRev').textContent=fmt(r*n*12);
+    document.getElementById('vat').textContent=fmt(p/11);
+  }
+  [rate,nights,price].forEach(function(el){el.addEventListener('input',calc)});
+  calc();
+
+  var form=document.getElementById('applyForm'),msg=document.getElementById('msg'),btn=document.getElementById('submitBtn');
+  var modelField=document.getElementById('modelField');
+  form.querySelectorAll('input[name=type]').forEach(function(r){r.addEventListener('change',function(){
+    modelField.classList.toggle('open',form.type.value==='보유 중인 캠핑카 등록');
+  })});
+  var phone=document.getElementById('phone');
+  phone.addEventListener('input',function(){
+    var d=phone.value.replace(/\D/g,'').slice(0,11);
+    phone.value=d.length<4?d:d.length<8?d.slice(0,3)+'-'+d.slice(3):d.slice(0,3)+'-'+d.slice(3,d.length-4)+'-'+d.slice(-4);
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); msg.textContent=''; msg.className='msg';
+    var miss=[];
+    if(!form.name.value.trim()) miss.push('이름');
+    if(!/^01[0-9]-?\d{3,4}-?\d{4}$/.test(form.phone.value.trim())) miss.push('휴대폰 번호');
+    if(!form.region.value) miss.push('지역');
+    if(!form.type.value) miss.push('등록 유형');
+    if(!form.owner.value) miss.push('명의 유형');
+    if(!form.privacy.checked) miss.push('개인정보 수집·이용 동의');
+    if(miss.length){msg.textContent=miss.join(', ')+' 항목을 확인해 주세요.';msg.classList.add('err');return;}
+    var data={}; new FormData(form).forEach(function(v,k){data[k]=v});
+    data.privacy=form.privacy.checked; data.marketing=form.marketing.checked; data.page=location.href;
+    btn.disabled=true; btn.textContent='신청하는 중…';
+    fetch('/api/apply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){if(!r.ok) throw 0; return r.json()})
+      .then(function(){form.querySelectorAll('.f,.grid2,.agree,fieldset,#submitBtn').forEach(function(el){el.style.display='none'});document.getElementById('thanks').style.display='block'})
+      .catch(function(){msg.textContent='신청이 전송되지 않았습니다. 잠시 후 다시 시도하시거나 02-785-9994로 전화해 주세요.';msg.classList.add('err');btn.disabled=false;btn.textContent='사전등록 신청하기'});
+  });
+})();
+</script>
+</body>
+</html>
