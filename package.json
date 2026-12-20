@@ -1,0 +1,6 @@
+{
+  "name": "vacar-host",
+  "private": true,
+  "description": "바카르 차주 모집·가이드 페이지 (Vercel)",
+  "engines": { "node": ">=18" }
+}
