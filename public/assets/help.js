@@ -27,4 +27,6 @@
     var k=b.dataset.k;
     document.querySelectorAll('.faq-group').forEach(function(g){g.style.display=(k==='all'||g.dataset.k===k)?'':'none'});
   })});
+  var k0=new URLSearchParams(location.search).get('k');
+  tabs.forEach(function(b){if(b.dataset.k===k0)b.click()});
 })();

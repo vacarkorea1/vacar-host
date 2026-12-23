@@ -91,7 +91,10 @@ footer p{line-height:1.8}
   .side{position:static;max-width:none;flex-basis:100%;display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
   .side p{display:none}
   .side a{white-space:nowrap;background:var(--sky);flex:none}
-  .top nav{display:none}
+  .top .wrap{flex-wrap:wrap;height:auto;padding-top:10px;gap:4px 12px}
+  .top nav{margin-left:0;width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}
+  .top nav a{white-space:nowrap;padding:6px 10px}
+  html{scroll-padding-top:110px}
   .layout{gap:16px;padding-top:16px}
   .side{margin:0 -20px;padding:0 20px 6px;width:auto}
 }
